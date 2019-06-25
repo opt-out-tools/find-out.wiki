@@ -3,4 +3,4 @@
 
 | Number | Data Set | Goal | Method | Conclusion | Remarks |
 | :--: | ----------- | ---------- | ---------- | -------------- | ------- |
-| 1. |||||
+| 1. | Crawled twitter using hate profiles and enumerated words| Detect hate speech using directed acyclic category graph to aid annotation to further distinguish sub-groups within hate speech, to help annotation |||
